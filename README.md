@@ -4,7 +4,7 @@ AIOS is a project exploring an operating-system environment designed around arti
 
 ## Project status
 
-**Concept and documentation stage.** The repository currently contains a minimal project overview and a documentation directory. This README defines an initial framing only; it does not claim that a bootable operating system, kernel, agent runtime, or production environment has been implemented.
+**Mark I bootstrap-foundation stage.** The repository contains the [Mark I architecture decision brief](docs/ARCHITECTURE.md) (Gentoo/OpenRC/KDE Plasma on x86-64), the [Mark I–III roadmap](docs/ROADMAP-MARK-I-II-III.md), and the first bootstrap utility — [Stage 3 signature and checksum verification](docs/BOOTSTRAP.md) in `scripts/verify-stage3.sh`, covered by `tests/test-verify-stage3.sh` and CI. It does not yet contain a bootable operating system, kernel, installer, agent runtime, or production environment, and the verification utility only verifies a locally downloaded archive: it does not download, extract, or install anything.
 
 ## Initial scope to investigate
 
@@ -30,11 +30,11 @@ AIOS is a distinct operating-system project. Shared standards may be adopted whe
 
 ## Architecture baseline
 
-See [the Mark I architecture decision brief](docs/ARCHITECTURE.md) for the selected Gentoo/OpenRC/Plasma baseline, system layers, AI permission boundaries, reproducible bootstrap requirements, and release gates. The first bootstrap utility, [Stage 3 signature and checksum verification](docs/BOOTSTRAP.md), is available under `scripts/`.
+See [the Mark I architecture decision brief](docs/ARCHITECTURE.md) for the selected Gentoo/OpenRC/Plasma baseline, system layers, AI permission boundaries, reproducible bootstrap requirements, and release gates, and [the generation roadmap](docs/ROADMAP-MARK-I-II-III.md) for the Mark I/II/III boundaries and open questions.
 
 ## Next steps
 
-See the `docs/` directory. The next engineering milestone is to publish a concise architecture decision document defining the intended system boundary, target hardware, initial boot/runtime strategy, and first demonstrable prototype.
+Per the architecture brief's milestones, the next engineering milestone is M1 — a verified base system: a verified Stage 3 archive (the utility above) booting a Gentoo AMD64 OpenRC system in QEMU, with required services started and the package inventory and build notes committed. No bootable image exists yet.
 
 ## License
 
